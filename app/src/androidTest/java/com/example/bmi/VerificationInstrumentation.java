@@ -65,7 +65,7 @@ public final class VerificationInstrumentation extends Instrumentation {
             String meal=runMeal?SimpleMealChecks.run(this,c)+NavigationChecks.run(this,c):"";
             String advice=runAdvice?AdviceChecks.run(this,c)+NavigationChecks.run(this,c):"";
             String updates=runUpdates?UpdateKeyChecks.run(this,c):"";
-            if(runLiveUpdate)updates+=UpdateLiveChecks.run(c);
+            if(runLiveUpdate)updates+=UpdateLiveChecks.run(this,c);
             result.putString("stream","PASS: "+assertions+" native database, locale, photo and persistence assertions\n"+ui+recognition+meal+advice+updates);finish(-1,result);
         }catch(Throwable e){result.putString("stream","FAIL: "+e+"\n"+android.util.Log.getStackTraceString(e));finish(0,result);}
         finally{if(db!=null)db.close();c.deleteDatabase("verification.db");}

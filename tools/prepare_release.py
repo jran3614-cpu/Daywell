@@ -25,6 +25,7 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument('apk', type=Path)
     p.add_argument('--sdk', type=Path, required=True)
+    p.add_argument('--output', type=Path, help='New directory under the project output folder')
     args = p.parse_args()
     versions = [x for x in (args.sdk/'build-tools').iterdir() if (x/'aapt.exe').exists()]
     tools = sorted(versions, key=lambda x: tuple(int(s) for s in x.name.split('.')))[-1]
@@ -41,7 +42,9 @@ def main():
     with zipfile.ZipFile(args.apk) as apk:
         for item in apk.infolist():
             scan(apk.read(item), 'APK/' + item.filename)
-    output = ROOT/'output'/('publish-' + version)
+    output = args.output.resolve() if args.output else ROOT/'output'/('publish-' + version)
+    if not output.resolve().is_relative_to((ROOT/'output').resolve()):
+        raise ValueError('Output must stay under the project output folder')
     if output.exists():
         raise ValueError('Output exists; inspect it rather than overwrite: ' + str(output))
     source = output/'source'
@@ -49,7 +52,7 @@ def main():
     files = ['build.gradle', 'settings.gradle', 'gradle.properties', 'gradlew', 'gradlew.bat',
              'gradle/wrapper/gradle-wrapper.jar', 'gradle/wrapper/gradle-wrapper.properties',
              'app/build.gradle', '.gitignore', 'README.md', 'tools/prepare_release.py']
-    for tree in ['app/src/main', 'app/src/debug', 'app/src/androidTest']:
+    for tree in ['app/src/main', 'app/src/debug', 'app/src/verification', 'app/src/androidTest']:
         files += [str(f.relative_to(ROOT)).replace('\\', '/') for f in (ROOT/tree).rglob('*') if f.is_file()]
     for name in files:
         file = ROOT/name
