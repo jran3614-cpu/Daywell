@@ -1,0 +1,36 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace 'com.example.bmi'
+    compileSdk 33
+
+    defaultConfig {
+        applicationId 'com.example.bmi'
+        minSdk 21
+        targetSdk 33
+        versionCode 9
+        versionName '2.6'
+        testInstrumentationRunner project.hasProperty('deviceSetup') ? 'com.example.bmi.DeviceSetupInstrumentation' : 'com.example.bmi.VerificationInstrumentation'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    bundle { language { enableSplit = false } }
+    // Isolated emulator application: regression data never replaces the user's installation.
+    buildTypes {
+        verification {
+            initWith debug
+            applicationIdSuffix '.verification'
+            versionNameSuffix '-verification'
+            if(project.hasProperty('updateFixture')) { versionNameSuffix '-fixture' }
+        }
+    }
+    testBuildType project.hasProperty('deviceSetup') ? 'debug' : 'verification'
+    sourceSets { verification { res.srcDir 'src/debug/res' } }
+    applicationVariants.all { variant ->
+        if(variant.buildType.name == 'verification' && project.hasProperty('updateFixture')) {
+            variant.outputs.each { output -> output.versionCodeOverride = 10 }
+        }
+    }
+}

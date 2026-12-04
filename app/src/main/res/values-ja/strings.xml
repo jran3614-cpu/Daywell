@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">軽やか</string>
+    <string name="settings">設定</string>
+    <string name="home_title">今日も、自分を大切に</string>
+    <string name="home_subtitle">食事と活動をひと目で</string>
+    <string name="profile_title">あなたのプロフィール</string>
+    <string name="profile_intro">18 歳以上の健康な成人向け。プロフィールは端末内に保存します。</string>
+    <string name="height">身長 · cm</string>
+    <string name="weight">体重 · kg</string>
+    <string name="age">年齢 · 歳</string>
+    <string name="sex">代謝式の性別パラメータ</string>
+    <string name="sex_note">代謝式の計算のみに使用し、写真からは推測しません。</string>
+    <string name="activity">普段の活動量</string>
+    <string name="goal">体重管理の目標</string>
+    <string name="step_target">1 日の歩数目標 · 歩</string>
+    <string name="save_profile">保存する</string>
+    <string name="save_failed">保存できませんでした。入力は保持されています。再試行してください。</string>
+    <string name="required">入力してください</string>
+    <string name="range_height">50～250 cm で入力し、単位を確認してください</string>
+    <string name="range_weight">10～400 kg で入力し、単位を確認してください</string>
+    <string name="range_age">18～120 歳の成人が対象です</string>
+    <string name="range_steps">1～100000 の整数を入力してください</string>
+    <string name="language">言語 / Language / 语言</string>
+    <string name="edit_profile">プロフィールを編集</string>
+    <string name="body_title">からだの記録</string>
+    <string name="weight_value">%1$.1f kg</string>
+    <string name="bmi_value">BMI  %1$.2f</string>
+    <string name="bmi_note">中国成人基準 · BMI はスクリーニング指標で、診断ではありません</string>
+    <string name="ree_value">推定安静時代謝  %1$.0f kcal/日</string>
+    <string name="ree_note">Mifflin-St Jeor 式による推定値です</string>
+    <string name="updated">更新：%1$s</string>
+    <string name="intake_title">今日の食事目標</string>
+    <string name="remaining">残りの目標量</string>
+    <string name="exceeded">目標を超えた量</string>
+    <string name="kcal_value">%1$.0f kcal</string>
+    <string name="target_value">目標  %1$.0f kcal</string>
+    <string name="recorded_value">記録済み  %1$.0f kcal</string>
+    <string name="no_food">今日の食事はまだ記録されていません</string>
+    <string name="partial_day">確認済みの記録に基づきます。1 日全体のエネルギー収支ではありません。</string>
+    <string name="food_title">食事の記録</string>
+    <string name="add_meal">食事を記録</string>
+    <string name="take_photo">撮影</string>
+    <string name="select_photo">写真を選択</string>
+    <string name="manual_entry">手動で入力</string>
+    <string name="resume_draft">食事の下書きを続ける</string>
+    <string name="meal_title">食事を確認</string>
+    <string name="meal_note">自動入力された料理と推定値を確認し、食べた量を選んで一括で記録します。修正する場合は詳細を開いてください。</string>
+    <string name="meal_category">食事の種類</string>
+    <string name="food_name">食品名</string>
+    <string name="grams">食品の重量 · g</string>
+    <string name="percent">食べた割合 · %</string>
+    <string name="per100">100 g あたりの熱量 · kcal</string>
+    <string name="notes">調理・油・ソースのメモ（任意）</string>
+    <string name="nutrition_reference">栄養情報の出典（任意）</string>
+    <string name="source_user">ユーザー入力</string>
+    <string name="source_model">AI 推定 · 要確認</string>
+    <string name="add_food">＋ 食品を追加</string>
+    <string name="remove_food">この食品を削除</string>
+    <string name="confirm_meal">確認して記録</string>
+    <string name="discard_draft">下書きを破棄</string>
+    <string name="discard_message">未保存の変更を破棄しますか？既存の食事記録は保持されます。</string>
+    <string name="delete_meal">この食事を削除</string>
+    <string name="delete_message">削除後、その日の摂取量を再計算します。</string>
+    <string name="cancel">キャンセル</string>
+    <string name="confirm">確認</string>
+    <string name="edit">編集</string>
+    <string name="error_food_name">食品名を入力してください（100 文字以内）</string>
+    <string name="error_grams">0 より大きく 10000 以下のグラム数を入力してください</string>
+    <string name="error_percent">0 より大きく 100 以下の割合を入力してください</string>
+    <string name="error_energy">100 g あたり 0～1000 kcal を入力してください</string>
+    <string name="food_limit">1 食につき 30 品まで</string>
+    <string name="meal_summary">%1$s · %2$.0f kcal</string>
+    <string name="recognize">この写真を解析</string>
+    <string name="recognition_unconfigured">解析サービスの準備ができていません。ホームの設定でサービスを登録し、バックエンドのキーと無料枠を設定してください。写真と下書きは保持され、手入力できます。</string>
+    <string name="photo_local">写真はアプリ内に保存され、ギャラリーには追加されません。解析を選んだ場合のみ送信します。</string>
+    <string name="photo_error">写真を読み込めません。撮影または選択し直してください。</string>
+    <string name="camera_missing">カメラアプリがありません。写真を選ぶか手動で入力してください。</string>
+    <string name="photo_preview">食事写真のプレビュー</string>
+    <string name="photo_processing">写真を準備中…</string>
+    <string name="steps_title">毎日、少しずつ歩こう</string>
+    <string name="steps_value">%1$d 歩</string>
+    <string name="steps_goal">目標  %1$d 歩</string>
+    <string name="steps_off">歩数計はオフです</string>
+    <string name="steps_no_sensor">この端末には歩数センサーがありません</string>
+    <string name="steps_denied">身体活動の権限がありません</string>
+    <string name="steps_waiting">有効です。センサーのデータを待っています</string>
+    <string name="steps_collecting">記録中 · 有効な計測区間のみ</string>
+    <string name="steps_interrupted">歩数計測が中断されました。再度有効にしてください</string>
+    <string name="steps_incomplete">記録は不完全な場合があります。携帯していない時間、停止中、日付をまたぐ間隔は推測で補完しません。</string>
+    <string name="enable_steps">バックグラウンド計測を有効にする</string>
+    <string name="stop_steps">計測を停止</string>
+    <string name="permission_title">身体活動を記録</string>
+    <string name="permission_message">身体活動の権限で歩数センサーを利用します。継続通知からいつでも停止できます。</string>
+    <string name="notification_denied">通知が許可されていません。計測は継続でき、アプリ内で停止できます。</string>
+    <string name="notification_channel">バックグラウンド歩数計</string>
+    <string name="notification_title">軽やかが歩数を記録中</string>
+    <string name="notification_text">%1$d 歩 · タップして今日の記録を表示</string>
+    <string name="suggestions">今日のひとこと</string>
+    <string name="suggest_empty">まず食べたものを記録しましょう。記録がないことは、食べていないことを意味しません。</string>
+    <string name="suggest_partial">ほかの食事、飲み物、油、ソースも記録すると、振り返りに役立ちます。</string>
+    <string name="suggest_over">記録した摂取量が目標を超えています。食事を抜いたり極端に運動したりせず、量と記録を振り返りましょう。</string>
+    <string name="suggest_underweight">BMI が成人の基準範囲より低いため、さらなる減量は提案しません。</string>
+    <string name="history">履歴</string>
+    <string name="history_empty">履歴はまだありません</string>
+    <string name="weight_history">体重の履歴</string>
+    <string name="privacy">データと計算について</string>
+    <string name="privacy_text">プロフィール、写真、記録は端末内に保存します。バックアップは無効で、アンインストールするとデータが削除されます。\n\n確認後、選択した写真と表示言語のみを Model Studio 北京へ直接送信します。身体情報は送信しません。再圧縮で位置情報を除去します。個人 Key は Android Keystore で暗号化し、開発者へ送りません。データ処理と課金は提供元の規約とアカウント設定に従います。無料枠の保護設定は確認できません。\n\n更新は公開 GitHub Releases を確認し、プロフィールや Key は送りません。自動確認は無効にできます。インストールにはシステムの確認が必要です。\n\n記録は元の日付とタイムゾーンを維持します。割り当てできない歩数は除外して不完全と表示します。歩数は熱量に換算せず重複加算しません。強制停止後の計測は保証できません。</string>
+    <string name="back">戻る</string>
+    <string-array name="sex_options">
+        <item>選択してください</item>
+        <item>男性（式のパラメータ）</item>
+        <item>女性（式のパラメータ）</item>
+    </string-array>
+    <string-array name="activity_options">
+        <item>選択してください</item>
+        <item>主に座っている</item>
+        <item>軽い活動</item>
+        <item>中程度の活動</item>
+        <item>多い活動</item>
+    </string-array>
+    <string-array name="goal_options">
+        <item>選択してください</item>
+        <item>体重維持</item>
+        <item>減量</item>
+    </string-array>
+    <string-array name="bmi_categories">
+        <item>低体重</item>
+        <item>基準範囲</item>
+        <item>過体重</item>
+        <item>肥満</item>
+    </string-array>
+    <string-array name="meal_categories">
+        <item>朝食</item>
+        <item>昼食</item>
+        <item>夕食</item>
+        <item>間食</item>
+    </string-array>
+    <string name="plan_title">毎日の自動計画</string>
+    <string name="auto_plan_note" formatted="false">プロフィールと活動量から推定します。減量の差し引きは最大 300 kcal または消費量の 10% で、BMI ≥ 24 の場合のみ適用します。</string>
+    <string name="step_override_hint">空欄の場合は活動量に応じて 4000 / 6000 / 8000 / 10000 歩を設定します。状況に合わせて調整できます。</string>
+    <string name="tdee_value">1 日の推定消費量  %1$.0f kcal</string>
+    <string name="plan_normal_weight">現在の BMI は減量条件を満たさないため、維持目標を使用します。</string>
+    <string name="plan_underweight">現在の身体情報では自動減量計画を提供しません。記録機能は利用できます。</string>
+    <string name="plan_basis">安静時代謝 × 活動係数 %1$.1f に、目標と摂取量の下限を適用します。</string>
+    <string name="retry_photo">撮影した写真を再処理</string>
+    <string name="pending_draft_message">別の食事の下書きがあります。完了または破棄してから、この記録を編集してください。</string>
+    <string name="recognition_settings">個人 Key と写真解析</string>
+    <string name="recognition_settings_note">自分のバックエンドのアドレスとアクセストークンを入力してください。百錬 API キーは入力しないでください。トークンは端末で暗号化します。空欄なら現在のアドレスのトークンを保持します。</string>
+    <string name="recognition_dev_note">開発版：エミュレーターから http://10.0.2.2:8787 でこの PC に接続できます。実機と正式版には HTTPS サービスが必要です。</string>
+    <string name="recognition_endpoint">バックエンド URL（HTTPS、パスなし）</string>
+    <string name="recognition_token">バックエンドのトークン（モデル API キーではありません）</string>
+    <string name="recognition_save">接続設定を保存</string>
+    <string name="recognition_check">接続確認（モデル呼び出しなし）</string>
+    <string name="recognition_clear">接続設定を削除</string>
+    <string name="recognition_saved">個人設定を保存しました。クラウド認証と利用枠は未確認です。</string>
+    <string name="recognition_config_error">有効な URL とトークンを先に保存してください。URL の変更時はトークンの再入力が必要です。正式版は HTTPS のみです。</string>
+    <string name="recognition_checking">バックエンドへの接続を確認中…</string>
+    <string name="recognition_ready">接続と設定を確認しました。モデル呼び出しやアカウントの現在の無料枠の照会は行っていません。</string>
+    <string name="recognition_test_service">テストサービスを使用中です。テストデータは実際の食品解析能力を示しません。</string>
+    <string name="recognition_running">写真を解析中…</string>
+    <string name="recognition_upload">この写真と表示言語を %1$s に送信し、バックエンドから百錬へ転送します。身体プロフィールは送信しません。\n\n結果は推定です。食品、量、実際に食べた割合を確認してください。新規解析は無料枠を消費する場合があります。入力済みの項目を保持し、候補を追加します。</string>
+    <string name="recognition_recover">前回のリクエストを復元（同じ ID）</string>
+    <string name="recognition_candidates">認識結果を自動入力しました。全量または半分を選んで確定してください。料理ごとの調整もできます。</string>
+    <string name="recognition_partial">一部の食品のみ認識できました。不足を補い、量、熱量、食べた割合を確認してください。</string>
+    <string name="recognition_no_food">食品を認識できませんでした。下書きは保持されます。撮り直すか手入力してください。</string>
+    <string name="recognition_unrecognized">食品を判別できません。下書きは保持されます。鮮明な写真か手入力をお試しください。</string>
+    <string name="recognition_auth">百炼の認証に失敗しました。個人 Key、北京ワークスペース、モデル権限を確認してください。下書きは保持されます。</string>
+    <string name="recognition_quota">モデルの無料枠を使い切りました。解析を停止し、有料利用には切り替えません。手入力は利用できます。</string>
+    <string name="recognition_expired">設定された無料枠の期限が過ぎたため、解析を停止しました。コンソールで確認してください。手入力は利用できます。</string>
+    <string name="recognition_daily_limit">ローカルバックエンドの本日の上限に達しました。明日試すか手入力してください。</string>
+    <string name="recognition_rate">サービスが混雑中、または回数制限中です。自動再試行はしていません。下書きは保持されます。</string>
+    <string name="recognition_timeout">タイムアウトまたは中断により結果が不明です。自動再試行せず下書きを保持しました。再度解析すると利用枠を消費したり料金が発生したりする場合があります。</string>
+    <string name="recognition_offline">解析サービスに接続できません。ネットワークとバックエンドの起動を確認してください。下書きは保持されます。</string>
+    <string name="recognition_tls">安全な接続の検証に失敗したか、リダイレクトが発生しました。HTTPS アドレスと証明書を確認してください。下書きは保持されます。</string>
+    <string name="recognition_invalid">結果の形式が不正、リクエストと不一致、または期限切れです。食品記録は作成せず下書きを保持しました。</string>
+    <string name="recognition_failure">解析サービスを利用できません。自動再試行せず、写真と下書きを保持しました。手入力できます。</string>
+    <string name="source_model_edited">AI 推定 · ユーザー編集済み（元の出典を保持）</string>
+    <string name="meal_portion_title">どのくらい食べましたか？</string>
+    <string name="meal_portion_help">現在のすべての料理の割合を変更します。取り分けた料理や食べた割合が異なる場合は、詳細で個別に調整してください。</string>
+    <string name="meal_eat_all">全部食べた</string>
+    <string name="meal_eat_half">半分食べた</string>
+    <string name="edit_food_details">詳細を確認・修正</string>
+    <string name="hide_food_details">詳細を閉じる</string>
+    <string name="dish_estimate">全量の推定：%1$s g · %2$s kcal</string>
+    <string name="dish_eaten">食べた割合 %1$s%% · 推定摂取量 %2$s kcal</string>
+    <string name="choose_eaten_amount">食べた量を選んでください。確定するまでは記録されません。</string>
+    <string name="dish_missing_estimate">量や熱量の一部を推定できません。詳細を開いて入力してください。</string>
+    <string name="meal_missing_estimate">料理の情報が不足しているため、摂取量の合計はまだ計算できません。</string>
+    <string name="meal_estimated_total">この食事の推定摂取量：%1$s kcal · 未確定</string>
+    <string name="navigation">メニュー</string>
+    <string name="navigation_hint">プロフィール・履歴・設定</string>
+    <string name="nav_today">今日</string>
+    <string name="reuse_meal">最近の食事を再利用</string>
+    <string name="photo_options">写真と認識の設定</string>
+    <string name="quick_edit">量・カロリー</string>
+    <string name="quick_edit_help">料理全体の重量と100 g当たりの熱量、食べた割合を入力します。下書きのみ変更されます。</string>
+    <string name="apply_to_draft">下書きに反映</string>
+    <string name="reuse_pending_draft">未完了の下書きを開きました。確定または破棄すると、別の食事を再利用できます。</string>
+</resources>
+

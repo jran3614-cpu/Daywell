@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy">#184F44</color>
+    <color name="blue">#39775D</color>
+    <color name="screen">#F5F5EF</color>
+    <color name="text">#223B34</color>
+    <color name="muted">#64736B</color>
+    <color name="white">#FFFFFF</color>
+    <color name="warning">#B3261E</color>
+    <color name="line">#DFE6DD</color>
+    <color name="hero_muted">#C5DCD1</color>
+</resources>

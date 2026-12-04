@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:locale="zh">
+    <string name="advice_title">今日饮食建议</string>
+    <string name="advice_details">查看食物分析与调整建议</string>
+    <string name="advice_no_budget">今天已记录约 %1$s kcal，目前没有可用于比较的每日摄入目标。</string>
+    <string name="advice_over">已记录约 %1$s kcal，目标 %2$s kcal，高出约 %3$s kcal。先核对记录，不用跳餐补偿。</string>
+    <string name="advice_within">已记录约 %1$s kcal，目标 %2$s kcal，差额约 %3$s kcal。这不是必须吃满或停止进食的指令。</string>
+    <string name="advice_start">先确认一餐的食物和实际吃下的份量，再查看针对这餐的建议。未确认草稿不计入。</string>
+    <string name="advice_drink">这次记录了「%1$s」。如果它含糖，下次可换成水或无糖茶；果汁也含游离糖，可考虑整果配水。先核对饮品标签和实际喝下的量。</string>
+    <string name="advice_fried">这次记录了「%1$s」。如果确实采用油炸做法，下次可试试少油的蒸煮做法，酱料分开放；做法改变后请重新核对热量。</string>
+    <string name="advice_portion">先核对「%1$s」的重量和实际食用比例。如果记录准确，下次吃它时可先取较小一份，吃完再根据饥饿感决定是否添餐；不需要今天挨饿补偿。</string>
+    <string name="advice_check">「%1$s」已按实际食用比例计入。核对重量、热量来源，以及油和酱料是否已经包含，避免漏记或重复计入。</string>
+    <string name="advice_next">下一餐怎么安排</string>
+    <string name="advice_balanced">下一餐保持正常进餐，可搭配蔬菜、主食和蛋白质食物，例如青菜、米饭与豆腐或鱼。按饥饿感安排份量，吃饱后不必勉强吃完。</string>
+    <string name="advice_underweight_next">优先规律进餐和食物多样性，保持足够摄入。这里只帮助核对饮食记录，不建议进一步减少份量或减重。</string>
+    <string name="advice_no_compensate">今天的超额不是明天要扣除的额度，也不需要靠跳餐或额外大量运动抵消。</string>
+    <string name="advice_partial">仅分析今天已确认的记录。记录可能尚未齐全，摄入目标差额不等于全天能量盈余或营养评价。</string>
+    <string name="advice_coverage">已记录 %1$d 餐次，覆盖：%2$s。其他餐次、饮料或零食如已吃过，也请补记。</string>
+    <string name="advice_contributors">已记录热量主要来自</string>
+    <string name="advice_rank_note">最多展示贡献较多的三项；热量贡献较多不代表这种食物不健康。同名食物可能来自不同餐次。</string>
+    <string name="advice_food_amount">实际约 %1$s g · 估计 %2$s kcal\n占已记录摄入 %3$.0f%%</string>
+    <string name="advice_review_meal">核对或修改这餐</string>
+    <string name="advice_basis">建议依据与范围</string>
+    <string name="advice_limits">建议在手机本地生成，只使用已确认的食物名称、重量、食用比例和热量。名称提示不等于实际配方；未计算糖、脂肪、蛋白质或纤维含量，也不据此判断营养缺乏。通用搭配与替换建议参考下列资料。</string>
+    <string name="advice_model_note">部分热量来自 AI 估算，即使确认入账也不是精确测量。可优先对照包装标签或可靠的营养资料。</string>
+    <string name="advice_who">WHO：健康饮食（网页）</string>
+    <string name="advice_nhs">NHS：饮食调整建议（网页）</string>
+    <string name="advice_no_browser">未找到可打开资料的浏览器。</string>
+</resources>

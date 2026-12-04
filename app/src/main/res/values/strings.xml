@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:locale="zh">
+    <string name="app_name">轻衡</string>
+    <string name="settings">设置</string>
+    <string name="home_title">今天，也好好照顾自己</string>
+    <string name="home_subtitle">饮食与活动，一目了然</string>
+    <string name="profile_title">你的身体档案</string>
+    <string name="profile_intro">适用于健康成年人（18 岁及以上）。档案仅保存在本机。</string>
+    <string name="height">身高 · cm</string>
+    <string name="weight">体重 · kg</string>
+    <string name="age">周岁</string>
+    <string name="sex">代谢公式的性别参数</string>
+    <string name="sex_note">仅用于代谢公式计算，不从照片推断。</string>
+    <string name="activity">平时的活动程度</string>
+    <string name="goal">体重管理目标</string>
+    <string name="step_target">每日步数目标 · 步</string>
+    <string name="save_profile">保存档案</string>
+    <string name="save_failed">保存失败，请重试。输入已保留。</string>
+    <string name="required">请完成此项</string>
+    <string name="range_height">请输入 50–250 cm，并确认单位</string>
+    <string name="range_weight">请输入 10–400 kg，并确认单位</string>
+    <string name="range_age">仅支持 18–120 岁的成年人</string>
+    <string name="range_steps">请输入 1–100000 的整数</string>
+    <string name="language">语言 / Language / 言語</string>
+    <string name="edit_profile">编辑身体档案</string>
+    <string name="body_title">身体概览</string>
+    <string name="weight_value">%1$.1f kg</string>
+    <string name="bmi_value">BMI  %1$.2f</string>
+    <string name="bmi_note">中国成人标准 · BMI 是筛查指标，并非诊断</string>
+    <string name="ree_value">估算静息代谢  %1$.0f kcal/天</string>
+    <string name="ree_note">Mifflin-St Jeor 估算值，不是实测结果</string>
+    <string name="updated">更新于 %1$s</string>
+    <string name="intake_title">今日饮食预算</string>
+    <string name="remaining">剩余预算</string>
+    <string name="exceeded">已超出目标</string>
+    <string name="kcal_value">%1$.0f kcal</string>
+    <string name="target_value">目标  %1$.0f kcal</string>
+    <string name="recorded_value">已记录  %1$.0f kcal</string>
+    <string name="no_food">今天还没有饮食记录</string>
+    <string name="partial_day">仅根据已确认的记录计算，不代表全天能量平衡。</string>
+    <string name="food_title">饮食记录</string>
+    <string name="add_meal">记录一餐</string>
+    <string name="take_photo">拍照</string>
+    <string name="select_photo">选择照片</string>
+    <string name="manual_entry">手动填写</string>
+    <string name="resume_draft">继续未完成的饮食草稿</string>
+    <string name="meal_title">确认这一餐</string>
+    <string name="meal_note">核对自动填写的菜品和估算值，选择吃下的份量后统一确认。需要修改时再展开详情。</string>
+    <string name="meal_category">餐次</string>
+    <string name="food_name">食物名称</string>
+    <string name="grams">这份食物的重量 · g</string>
+    <string name="percent">实际吃下 · %</string>
+    <string name="per100">每 100 g 热量 · kcal</string>
+    <string name="notes">烹调、油和酱料备注（可选）</string>
+    <string name="nutrition_reference">营养来源说明（可选）</string>
+    <string name="source_user">用户填写</string>
+    <string name="source_model">AI 估算 · 需核对</string>
+    <string name="add_food">＋ 添加一种食物</string>
+    <string name="remove_food">移除此食物</string>
+    <string name="confirm_meal">确认并记录摄入</string>
+    <string name="discard_draft">放弃草稿</string>
+    <string name="discard_message">放弃本次未保存的修改？已有的饮食记录将保留。</string>
+    <string name="delete_meal">删除这一餐</string>
+    <string name="delete_message">删除后会重新计算当天的摄入。</string>
+    <string name="cancel">取消</string>
+    <string name="confirm">确定</string>
+    <string name="edit">编辑</string>
+    <string name="error_food_name">请填写食物名称（最多 100 字）</string>
+    <string name="error_grams">请输入大于 0 且不超过 10000 的克数</string>
+    <string name="error_percent">请输入大于 0 且不超过 100 的比例</string>
+    <string name="error_energy">请输入 0–1000 kcal / 100 g</string>
+    <string name="food_limit">每餐最多 30 种食物</string>
+    <string name="meal_summary">%1$s · %2$.0f kcal</string>
+    <string name="recognize">识别这张照片</string>
+    <string name="recognition_unconfigured">识别服务尚未就绪。请在首页设置中配置识别服务，并在后端完成密钥与免费额度设置。照片和草稿保留，可继续手动填写。</string>
+    <string name="photo_local">照片仅保存在应用内，不加入系统相册。主动点击识别才会上传。</string>
+    <string name="photo_error">无法读取照片，请重新拍摄或选择。</string>
+    <string name="camera_missing">没有可用的相机应用，可选择照片或手动填写。</string>
+    <string name="photo_preview">本餐照片预览</string>
+    <string name="photo_processing">正在处理照片…</string>
+    <string name="steps_title">每天，多走一点</string>
+    <string name="steps_value">%1$d 步</string>
+    <string name="steps_goal">目标  %1$d 步</string>
+    <string name="steps_off">计步未开启</string>
+    <string name="steps_no_sensor">此设备未提供计步传感器</string>
+    <string name="steps_denied">尚未获得身体活动权限</string>
+    <string name="steps_waiting">已开启，等待传感器数据</string>
+    <string name="steps_collecting">正在记录 · 仅包含有效采集区间</string>
+    <string name="steps_interrupted">计步已中断，请手动重新开启</string>
+    <string name="steps_incomplete">记录可能不完整；未携带手机、暂停或跨日间隔不会被推算补齐。</string>
+    <string name="enable_steps">开启后台计步</string>
+    <string name="stop_steps">停止计步</string>
+    <string name="permission_title">记录身体活动</string>
+    <string name="permission_message">允许身体活动权限后，应用使用手机计步传感器。开启后会显示持续通知，可随时停止。</string>
+    <string name="notification_denied">通知未获授权；计步仍可运行，可在应用内停止。</string>
+    <string name="notification_channel">后台计步</string>
+    <string name="notification_title">轻衡正在计步</string>
+    <string name="notification_text">%1$d 步 · 点击查看今日进度</string>
+    <string name="suggestions">给今天的小建议</string>
+    <string name="suggest_empty">先记录今天吃过的食物，再一起回顾摄入。没有记录不代表没有进食。</string>
+    <string name="suggest_partial">记得补全其他餐次、饮料、油和酱料，记录会更有参考价值。</string>
+    <string name="suggest_over">已记录摄入超出当前目标。可以回顾份量和记录，无需靠跳餐或极端运动补偿。</string>
+    <string name="suggest_underweight">当前 BMI 低于成人正常范围，不提供继续减重建议。</string>
+    <string name="history">历史记录</string>
+    <string name="history_empty">还没有历史记录</string>
+    <string name="weight_history">体重记录</string>
+    <string name="privacy">数据与计算说明</string>
+    <string name="privacy_text">档案、照片和记录保存在本机；系统备份已关闭。卸载会清除本机数据。\n\n主动确认识别后，所选照片和界面语言直接发送至百炼北京地域，不发送身体档案。照片重编码去除位置等元数据。个人 Key 由 Android Keystore 加密保存，不发送至开发者服务器。百炼的数据处理与计费以其服务条款及账户设置为准；应用无法验证免费保护开关。\n\n自动更新仅向公开 GitHub Releases 查询版本，不发送档案或 Key；可在更新页面关闭自动检查。安装需系统确认。\n\n历史记录保留原日期和时区。无法准确分配的步数区间不计入并标记不完整。步数不折算为热量，也不重复加入总消耗。强制停止后不能保证继续计步。</string>
+    <string name="back">返回</string>
+    <string-array name="sex_options">
+        <item>请选择</item>
+        <item>男（公式参数）</item>
+        <item>女（公式参数）</item>
+    </string-array>
+    <string-array name="activity_options">
+        <item>请选择</item>
+        <item>久坐为主</item>
+        <item>轻度活动</item>
+        <item>中等活动</item>
+        <item>较高活动</item>
+    </string-array>
+    <string-array name="goal_options">
+        <item>请选择</item>
+        <item>维持体重</item>
+        <item>减轻体重</item>
+    </string-array>
+    <string-array name="bmi_categories">
+        <item>体重偏低</item>
+        <item>正常范围</item>
+        <item>超重</item>
+        <item>肥胖</item>
+    </string-array>
+    <string-array name="meal_categories">
+        <item>早餐</item>
+        <item>午餐</item>
+        <item>晚餐</item>
+        <item>加餐</item>
+    </string-array>
+    <string name="plan_title">每日自动计划</string>
+    <string name="auto_plan_note" formatted="false">按身体档案和活动程度估算。减重缺口不超过 300 kcal 或全天消耗的 10%；仅 BMI ≥ 24 时启用。</string>
+    <string name="step_override_hint">留空则按活动等级使用 4000 / 6000 / 8000 / 10000 步；可按自身情况调整。</string>
+    <string name="tdee_value">估算全天消耗  %1$.0f kcal</string>
+    <string name="plan_normal_weight">当前 BMI 未达到减重条件，使用维持预算。</string>
+    <string name="plan_underweight">当前身体参数不适合自动减重计划，仅提供记录功能。</string>
+    <string name="plan_basis">预算来自静息代谢 × 活动系数 %1$.1f，并应用目标及摄入保护规则。</string>
+    <string name="retry_photo">重新处理拍摄的照片</string>
+    <string name="pending_draft_message">已有另一份未完成的饮食草稿。请先完成或放弃草稿，再编辑这条记录。</string>
+    <string name="recognition_settings">个人 Key 与识别</string>
+    <string name="recognition_settings_note">填写你自己的识别后端地址和访问令牌。这里不能填写百炼 API Key。令牌在本机加密保存，留空可沿用当前地址的令牌。</string>
+    <string name="recognition_dev_note">开发版本：模拟器可使用 http://10.0.2.2:8787 连接本机后端；真机和正式版本需要 HTTPS 服务。</string>
+    <string name="recognition_endpoint">后端地址（HTTPS，不含路径）</string>
+    <string name="recognition_token">后端访问令牌（不是模型 API Key）</string>
+    <string name="recognition_save">保存服务配置</string>
+    <string name="recognition_check">检查连接（不调用模型）</string>
+    <string name="recognition_clear">清除服务配置</string>
+    <string name="recognition_saved">个人配置已保存；云端授权与额度尚未验证。</string>
+    <string name="recognition_config_error">请先保存有效的后端地址和访问令牌。更换地址时必须重新填写令牌。正式服务只接受 HTTPS。</string>
+    <string name="recognition_checking">正在检查后端连接…</string>
+    <string name="recognition_ready">后端已连接，配置检查通过。此检查未调用模型，也未查询账号的实时额度。</string>
+    <string name="recognition_test_service">当前使用测试服务，结果是测试数据，不代表真实识别能力。</string>
+    <string name="recognition_running">正在识别照片，请稍候…</string>
+    <string name="recognition_upload">将这张照片和界面语言发送至 %1$s，再由后端提交百炼进行识别。不会发送身体档案。\n\n结果仅为估算，需核对食品、份量和实际食用比例。新建识别可能消耗免费额度；已有填写内容会保留并追加候选食品。</string>
+    <string name="recognition_recover">恢复上次请求（沿用请求编号）</string>
+    <string name="recognition_candidates">识别结果已自动填入。选择整餐吃完或一半，再确认入账；也可单独调整菜品。</string>
+    <string name="recognition_partial">仅识别出部分食品。候选项已加入草稿，请补充遗漏并核对份量、热量和实际食用比例。</string>
+    <string name="recognition_no_food">照片中未识别到食品。草稿保留，可重新拍摄或手动填写。</string>
+    <string name="recognition_unrecognized">暂时无法判断照片中的食品。草稿保留，请换一张清晰照片或手动填写。</string>
+    <string name="recognition_auth">百炼授权失败，请检查个人 Key、北京工作空间及模型权限。草稿保留。</string>
+    <string name="recognition_quota">模型免费额度已耗尽，识别已停止。不会切换到付费调用，可继续手动记录。</string>
+    <string name="recognition_expired">已配置的免费额度有效期已到，识别已停止。请在百炼控制台核实；可继续手动记录。</string>
+    <string name="recognition_daily_limit">已达到本机后端今日调用上限，请明日再试或手动记录。</string>
+    <string name="recognition_rate">服务繁忙或请求过于频繁。未自动重试，草稿已保留。</string>
+    <string name="recognition_timeout">请求超时或被中断，结果尚不确定。草稿已保留，没有自动重试。再次识别可能重复消耗额度或产生费用。</string>
+    <string name="recognition_offline">无法连接识别服务，请检查网络和本机后端是否运行。草稿已保留。</string>
+    <string name="recognition_tls">安全连接验证失败或服务发生重定向。请核对 HTTPS 地址与证书；草稿保留。</string>
+    <string name="recognition_invalid">识别结果格式无效、与请求不匹配或已过期，未写入食品记录。草稿保留。</string>
+    <string name="recognition_failure">识别服务暂时不可用。未自动重试，照片和草稿保留，可手动填写。</string>
+    <string name="source_model_edited">AI 估算 · 用户已修改（原始来源保留）</string>
+    <string name="meal_portion_title">这餐吃了多少？</string>
+    <string name="meal_portion_help">快捷选择会覆盖当前所有菜品的食用比例。合餐或各菜吃得不同时，请在详情中分别调整。</string>
+    <string name="meal_eat_all">整餐吃完</string>
+    <string name="meal_eat_half">整餐吃了一半</string>
+    <string name="edit_food_details">查看或修改详情</string>
+    <string name="hide_food_details">收起详情</string>
+    <string name="dish_estimate">估算整份 %1$s g · %2$s kcal</string>
+    <string name="dish_eaten">吃下 %1$s%% · 预计摄入 %2$s kcal</string>
+    <string name="choose_eaten_amount">请选择实际吃下的份量，确认前不会入账。</string>
+    <string name="dish_missing_estimate">部分份量或热量无法估计，请展开详情补充。</string>
+    <string name="meal_missing_estimate">部分菜品信息待补充，暂不能计算完整摄入。</string>
+    <string name="meal_estimated_total">本餐预计摄入 %1$s kcal · 待确认</string>
+    <string name="navigation">菜单</string>
+    <string name="navigation_hint">常用操作留在首页，其余在这里</string>
+    <string name="nav_today">今日</string>
+    <string name="reuse_meal">复用最近一餐</string>
+    <string name="photo_options">照片与识别选项</string>
+    <string name="quick_edit">份量与热量</string>
+    <string name="quick_edit_help">重量和每 100 g 热量描述整份食物，再按实际吃下的比例计算。这里只修改草稿。</string>
+    <string name="apply_to_draft">应用到草稿</string>
+    <string name="reuse_pending_draft">已恢复未完成草稿。确认或放弃后，可复用其他餐食。</string>
+</resources>
+

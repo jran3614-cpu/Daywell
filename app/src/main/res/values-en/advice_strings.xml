@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="advice_title">Today’s food advice</string>
+    <string name="advice_details">Review foods and adjustments</string>
+    <string name="advice_no_budget">About %1$s kcal logged today. No daily intake target is available for comparison.</string>
+    <string name="advice_over">About %1$s kcal logged against a %2$s kcal target: about %3$s kcal over. Check records first; do not skip meals to compensate.</string>
+    <string name="advice_within">About %1$s kcal logged against a %2$s kcal target: a gap of about %3$s kcal. This is not an instruction to fill the gap or stop eating.</string>
+    <string name="advice_start">Confirm a meal and the amount actually eaten to get advice based on it. Unconfirmed drafts are excluded.</string>
+    <string name="advice_drink">You logged “%1$s”. If it contains sugar, consider water or unsweetened tea next time. Juice also contains free sugars; whole fruit with water is another option. Check the label and amount drunk first.</string>
+    <string name="advice_fried">You logged “%1$s”. If it was deep-fried, try a steamed or boiled version using less oil next time, with sauce served separately. Recheck calories when the recipe changes.</string>
+    <string name="advice_portion">First check the weight and amount eaten for “%1$s”. If correct, next time start with a smaller serving and decide whether to add more based on hunger. There is no need to go hungry today to compensate.</string>
+    <string name="advice_check">“%1$s” is counted at the percentage eaten. Check the weight, calorie source and whether oil and sauces are already included to avoid omissions or double counting.</string>
+    <string name="advice_next">Planning your next meal</string>
+    <string name="advice_balanced">Keep regular meals. Combine vegetables, a starchy food and a protein source, such as greens, rice and tofu or fish. Choose portions according to hunger; you do not have to finish everything when full.</string>
+    <string name="advice_underweight_next">Prioritize regular, varied meals and adequate intake. This review helps check records; it does not recommend smaller portions or further weight loss.</string>
+    <string name="advice_no_compensate">Today’s excess is not a deduction from tomorrow’s allowance. Do not offset it by skipping meals or excessive exercise.</string>
+    <string name="advice_partial">Only today’s confirmed records are analyzed. They may be incomplete. The target gap is not your full-day energy surplus or a nutritional assessment.</string>
+    <string name="advice_coverage">%1$d meal entries covering: %2$s. Add other meals, drinks or snacks if already consumed.</string>
+    <string name="advice_contributors">Main contributors to logged calories</string>
+    <string name="advice_rank_note">Up to three larger contributors are shown. More calories do not mean a food is unhealthy. The same food may appear in different meals.</string>
+    <string name="advice_food_amount">About %1$s g eaten · estimated %2$s kcal\n%3$.0f%% of logged intake</string>
+    <string name="advice_review_meal">Check or edit this meal</string>
+    <string name="advice_basis">Basis and limits</string>
+    <string name="advice_limits">Advice is generated on your phone using confirmed food names, weights, eaten percentages and calories. A name does not establish a recipe. Sugar, fat, protein and fibre are not calculated, and nutrient deficiencies are not inferred. General meal and swap suggestions refer to the sources below.</string>
+    <string name="advice_model_note">Some calories are AI estimates. Confirmation does not make them precise measurements. Prefer packaging labels or reliable nutrition information when available.</string>
+    <string name="advice_who">WHO: Healthy diet (web)</string>
+    <string name="advice_nhs">NHS: Dietary adjustments (web)</string>
+    <string name="advice_no_browser">No browser is available to open the source.</string>
+</resources>

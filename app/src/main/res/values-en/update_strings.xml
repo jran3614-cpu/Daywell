@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="byok_note">Use your own Alibaba Cloud Model Studio API Key. Photos go directly to the Beijing service using qwen3-vl-flash. Android Keystore protects the saved Key on this device; it is not sent to the developer or exported in backups. Confirm estimates before recording them.</string>
+    <string name="byok_workspace">Beijing workspace ID (blank for default workspace)</string>
+    <string name="byok_key">Personal API Key (blank keeps the saved Key)</string>
+    <string name="byok_free_confirm">I enabled stop-on-exhaustion for this model in the Bailian console</string>
+    <string name="byok_expiry">Free quota expiry YYYY-MM-DD (stops at midnight Beijing time)</string>
+    <string name="byok_paid">Allow paid calls on my own account (off by default)</string>
+    <string name="byok_paid_warning">Bailian may charge your Alibaba Cloud account. Prices and free allowances are controlled by the provider. This app cannot check your balance or guarantee free calls. This switch does not change console settings. Enable paid calls?</string>
+    <string name="byok_check">Check local configuration (no model call)</string>
+    <string name="byok_local_ok">Local configuration is valid. Cloud credentials, quota and billing settings have not been verified.</string>
+    <string name="byok_not_ready">Configure a valid personal Key and Beijing workspace. Free mode also needs confirmed console stop-on-exhaustion and a future expiry date. After quota exhaustion, verify renewed quota before clearing and reconfiguring the Key, or explicitly enable paid mode.</string>
+    <string name="byok_future">This app does not use the developer Key. A managed paid service is planned for later; its service credentials will stay on the server.</string>
+    <string name="byok_upload_paid">Send this photo directly to %1$s using your Key? Charges may apply. Retrying after a timeout may incur another charge; the app does not retry automatically.</string>
+    <string name="byok_upload_free">Send this photo directly to %1$s? Free protection relies on console stop-on-exhaustion, which this app cannot verify. No automatic retry; results are estimates.</string>
+    <string name="update_title">App updates</string>
+    <string name="update_current">Current version %1$s</string>
+    <string name="update_note">Checks public GitHub Releases on opening and about daily in the background, subject to Android scheduling. Downloads use data. After verification, Android asks you to approve installation. Existing records are retained. GitHub may be unreachable on some mainland China networks; retry later if needed.</string>
+    <string name="update_auto">Automatically check for updates</string>
+    <string name="update_idle">Check for the latest version.</string>
+    <string name="update_check">Check for updates</string>
+    <string name="update_download">Download and install (reuse verified download)</string>
+    <string name="update_available">Version %1$s is available</string>
+    <string name="update_checking">Checking…</string>
+    <string name="update_latest">No newer compatible version is available.</string>
+    <string name="update_failed">Check, download or verification failed. Check your network and retry. The installed app and records are unchanged.</string>
+    <string name="update_downloading">Downloading and verifying the APK…</string>
+    <string name="update_ready">APK verified. Return here and tap Download and install to continue.</string>
+    <string name="update_permission">Allow Daywell to install apps in system settings, then return here and tap Download and install again.</string>
+    <string name="update_new">New version · View update</string>
+</resources>

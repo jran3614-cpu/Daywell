@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="byok_note">自分の Alibaba Cloud Model Studio API Key を使用します。写真は北京リージョンの qwen3-vl-flash に直接送信されます。Key は Android Keystore で暗号化し端末内に保存し、開発者へ送信せずバックアップにも含めません。推定結果は確認後に記録されます。</string>
+    <string name="byok_workspace">北京ワークスペース ID（既定の場合は空欄）</string>
+    <string name="byok_key">個人 API Key（空欄なら保存済み Key を維持）</string>
+    <string name="byok_free_confirm">百炼コンソールでこのモデルの無料枠終了時の停止を有効にしました</string>
+    <string name="byok_expiry">無料枠期限 YYYY-MM-DD（北京時間の当日午前0時に停止）</string>
+    <string name="byok_paid">自分のアカウントで有料呼び出しを許可（初期設定はオフ）</string>
+    <string name="byok_paid_warning">百炼が Alibaba Cloud アカウントに課金する場合があります。料金と無料枠はサービス側で決まります。このアプリは残高を確認できず、無料利用を保証しません。コンソールの設定は変更されません。有料利用を有効にしますか？</string>
+    <string name="byok_check">端末内の設定を確認（モデル呼び出しなし）</string>
+    <string name="byok_local_ok">端末内の設定は有効です。クラウドの Key、利用枠、課金設定は未確認です。</string>
+    <string name="byok_not_ready">個人 Key と北京ワークスペースを設定してください。無料モードではコンソールの停止設定の確認と将来の期限が必要です。枠を使い切った場合は新しい枠を確認してから Key を削除して再設定するか、有料モードを有効にしてください。</string>
+    <string name="byok_future">開発者の Key は使用しません。運営側の有料サービスは今後の予定で、サービス用 Key はサーバー内にのみ保存します。</string>
+    <string name="byok_upload_paid">自分の Key で写真を %1$s に直接送信しますか？料金が発生する場合があります。タイムアウト後の再試行も課金される可能性があり、自動再試行は行いません。</string>
+    <string name="byok_upload_free">写真を %1$s に直接送信しますか？無料利用の保護はコンソールの停止設定に依存し、このアプリでは確認できません。自動再試行は行わず、結果は推定値です。</string>
+    <string name="update_title">アプリの更新</string>
+    <string name="update_current">現在のバージョン %1$s</string>
+    <string name="update_note">起動時と約1日ごとに公開 GitHub Releases を確認します。バックグラウンド実行時刻は Android が管理します。ダウンロードには通信量を使用し、検証後にインストールの確認が必要です。既存の記録は保持します。中国本土の一部ネットワークでは GitHub に接続できない場合があります。</string>
+    <string name="update_auto">更新を自動確認</string>
+    <string name="update_idle">最新バージョンを確認してください。</string>
+    <string name="update_check">更新を確認</string>
+    <string name="update_download">ダウンロードしてインストール（保存済みの場合は再検証）</string>
+    <string name="update_available">バージョン %1$s が利用可能</string>
+    <string name="update_checking">確認中…</string>
+    <string name="update_latest">利用可能な新しい互換バージョンはありません。</string>
+    <string name="update_failed">確認、ダウンロード、または検証に失敗しました。ネットワークを確認して再試行してください。既存のアプリと記録は変更されません。</string>
+    <string name="update_downloading">APK をダウンロードして検証中…</string>
+    <string name="update_ready">APK を検証しました。この画面で再度ボタンを押すとインストールを続けられます。</string>
+    <string name="update_permission">システム設定で Daywell からのインストールを許可し、この画面に戻って再度ボタンを押してください。</string>
+    <string name="update_new">新しいバージョン・更新を表示</string>
+</resources>

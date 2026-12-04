@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="advice_title">今日の食事アドバイス</string>
+    <string name="advice_details">食品と調整方法を見る</string>
+    <string name="advice_no_budget">今日の記録は約 %1$s kcalです。比較できる1日の摂取目標はありません。</string>
+    <string name="advice_over">記録は約 %1$s kcal、目標は %2$s kcalで、約 %3$s kcal上回っています。まず記録を確認し、埋め合わせのために食事を抜かないでください。</string>
+    <string name="advice_within">記録は約 %1$s kcal、目標は %2$s kcalで、差は約 %3$s kcalです。この差を必ず食べ切る、または食事をやめるという指示ではありません。</string>
+    <string name="advice_start">食事と実際に食べた量を確定すると、それに基づくアドバイスが表示されます。未確定の下書きは含みません。</string>
+    <string name="advice_drink">「%1$s」が記録されています。砂糖を含む飲料なら、次回は水や無糖のお茶も選択肢です。ジュースにも遊離糖が含まれるため、果物と水への置き換えも考えられます。まずラベルと飲んだ量を確認しましょう。</string>
+    <string name="advice_fried">「%1$s」が記録されています。実際に油で揚げた料理なら、次回は油を控えた蒸し料理やゆで料理を試し、ソースを別添えにしてみましょう。調理法が変われば熱量も確認し直してください。</string>
+    <string name="advice_portion">まず「%1$s」の重量と食べた割合を確認しましょう。記録が正しければ、次回は少なめに盛り、空腹感に応じて追加する方法もあります。今日の埋め合わせで空腹を我慢する必要はありません。</string>
+    <string name="advice_check">「%1$s」は食べた割合に応じて計算しています。重量、熱量の出典、油やソースが含まれているかを確認し、記録漏れや二重計上を防ぎましょう。</string>
+    <string name="advice_next">次の食事の組み立て方</string>
+    <string name="advice_balanced">規則的に食事をとり、野菜、主食、たんぱく質源を組み合わせましょう。例えば青菜、ご飯、豆腐や魚などです。量は空腹感に合わせ、満腹なら無理に食べ切る必要はありません。</string>
+    <string name="advice_underweight_next">規則的で多様な食事と十分な摂取を優先してください。ここでは記録の確認を支援し、量を減らすことや追加の減量は勧めません。</string>
+    <string name="advice_no_compensate">今日の超過分を明日の目標から差し引く必要はありません。欠食や過度な運動による埋め合わせも不要です。</string>
+    <string name="advice_partial">今日の確定済み記録のみを分析します。記録は未完了の場合があります。目標との差は1日全体のエネルギー余剰や栄養評価ではありません。</string>
+    <string name="advice_coverage">記録は %1$d 件：%2$s。ほかに食べた食事、飲料、間食があれば追加してください。</string>
+    <string name="advice_contributors">記録した熱量の主な内訳</string>
+    <string name="advice_rank_note">熱量への寄与が大きい順に最大3項目を表示します。熱量が多いことは不健康という意味ではありません。同じ食品でも食事が異なる場合があります。</string>
+    <string name="advice_food_amount">食べた量は約 %1$s g・推定 %2$s kcal\n記録した摂取量の %3$.0f%%</string>
+    <string name="advice_review_meal">この食事を確認・編集</string>
+    <string name="advice_basis">根拠と範囲</string>
+    <string name="advice_limits">確定した食品名、重量、食べた割合、熱量から端末内で生成します。名前だけでは調理法は確定できません。糖、脂質、たんぱく質、食物繊維の量は計算せず、栄養不足も推定しません。一般的な組み合わせや置き換えの参考資料は以下です。</string>
+    <string name="advice_model_note">一部の熱量はAIの推定です。確定しても正確な実測値にはなりません。可能なら包装の表示や信頼できる栄養資料を確認してください。</string>
+    <string name="advice_who">WHO：健康的な食事（ウェブ）</string>
+    <string name="advice_nhs">NHS：食事の調整（ウェブ）</string>
+    <string name="advice_no_browser">資料を開くブラウザが見つかりません。</string>
+</resources>

@@ -1,0 +1,6 @@
+<resources>
+    <item name="quick_grams" type="id" />
+    <item name="quick_energy" type="id" />
+    <item name="quick_percent" type="id" />
+    <item name="meal_portion_choices" type="id" />
+</resources>
